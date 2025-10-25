@@ -1,0 +1,130 @@
+/* Modal styles for certificate images */
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 90vh;
+    object-fit: contain;
+    border: 2px solid var(--main-color);
+    border-radius: 8px;
+    box-shadow: 0 0 20px var(--main-color);
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.image-modal.active .modal-content {
+    transform: scale(1);
+}
+
+.modal-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: var(--main-color);
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.modal-close:hover {
+    color: #fff;
+    text-shadow: 0 0 10px var(--main-color);
+}
+
+/* Enhanced responsive styles for education section */
+@media (max-width: 768px) {
+    .education {
+        padding: 60px 10px;
+    }
+
+    .education h2 {
+        font-size: 3.5rem;
+        margin-bottom: 3rem;
+    }
+
+    .timeline-items::before {
+        left: 7px;
+    }
+
+    .timeline-item {
+        width: 100%;
+        margin-left: 0;
+        padding-left: 37px;
+    }
+
+    .timeline-item:nth-child(odd),
+    .timeline-item:nth-child(even) {
+        left: 0;
+    }
+
+    .timeline-dot {
+        left: 0;
+    }
+
+    .timeline-content {
+        padding: 15px;
+    }
+
+    .timeline-date {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .education h2 {
+        font-size: 2.8rem;
+    }
+
+    .timeline-content {
+        padding: 12px;
+    }
+
+    .timeline-content h3 {
+        font-size: 16px;
+    }
+
+    .timeline-content p {
+        font-size: 14px;
+    }
+
+    .timeline-date {
+        font-size: 13px;
+    }
+}
+
+/* Enhanced certificate styles for mobile */
+@media (max-width: 768px) {
+    .certifications ul li {
+        padding: 1.5rem;
+    }
+
+    .certifications ul li img {
+        width: 140px;
+        height: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .certifications ul li {
+        padding: 1rem;
+    }
+
+    .certifications ul li img {
+        width: 120px;
+        height: 120px;
+    }
+}
